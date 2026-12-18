@@ -1,0 +1,6 @@
+numpy
+scipy
+pytest
+# optional, for --dense (MiniLM embeddings):
+# torch
+# transformers
